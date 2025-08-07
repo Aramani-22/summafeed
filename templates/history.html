@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summary History</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📜 Summary History (Last 10)</h1>
+        </header>
+        <div class="history">
+            {% for article, summary, timestamp in summaries %}
+                <div class="history-item">
+                    <strong>Original Article:</strong>
+                    <p>{{ article }}</p>
+                    <strong>Summary:</strong>
+                    <p>{{ summary }}</p>
+                    <small><em>{{ timestamp }}</em></small>
+                </div>
+            {% endfor %}
+        </div>
+        <br>
+        <a href="/" class="button">🔙 Back to Home</a>
+    </div>
+</body>
+</html>

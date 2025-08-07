@@ -1,0 +1,5 @@
+Flask
+transformers
+torch
+newsapi-python
+mysql-connector-python

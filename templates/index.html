@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News Summarizer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📰 AI News Summarizer</h1>
+        </header>
+
+        <form method="POST" action="/summarize" class="input-form">
+            <textarea name="news_text" rows="15" cols="80" placeholder="Paste your news article here..."></textarea><br><br>
+            <input type="submit" value="Summarize" class="button">
+        </form>
+
+        <div class="links">
+            <a href="/news">Fetch Live News</a> | 
+            <a href="/history">View Summary History</a>
+        </div>
+    </div>
+</body>
+</html>
