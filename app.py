@@ -27,7 +27,7 @@ try:
 except mysql.connector.Error as err:
     conn = None
     cursor = None
-    print(f"❌ Error connecting to MySQL: {err}")
+    print(f" Error connecting to MySQL: {err}")
 
 @app.route("/")
 def home():
